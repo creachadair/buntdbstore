@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/creachadair/ffs v0.18.6
-	github.com/tidwall/buntdb v1.3.2
+	github.com/tidwall/buntdb v1.4.0
 )
 
 require (
